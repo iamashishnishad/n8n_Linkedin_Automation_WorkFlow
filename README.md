@@ -20,6 +20,6 @@ This n8n automation streamlines the process of researching, generating, and publ
 
 You can watch the video below to see how the automation works:
 
-<video src="workflow_automation.mp4" controls="controls" width="100%">
-</video>
+[![LinkedIn Automation Workflow Demo](https://img.youtube.com/vi/cevmlVavBNI/0.jpg)](https://www.youtube.com/watch?v=cevmlVavBNI)
 
+[Watch the demo on YouTube](https://www.youtube.com/watch?v=cevmlVavBNI)
